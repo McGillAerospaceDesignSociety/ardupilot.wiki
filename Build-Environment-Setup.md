@@ -1,5 +1,3 @@
-# Ardupilot Development Quickstart
-
 This document provides an alternate set of instructions to setup a build environment for the ArduPilot flight control system. In contrast to the [Ardupilot's official documentation](http://ardupilot.org/dev/index.html#), this document is heavily condensed. 
 
 Setting up a build environment for Ardupilot consists of four primary elements:
@@ -9,12 +7,12 @@ Setting up a build environment for Ardupilot consists of four primary elements:
 3. Build with waf and upload to autopilot hardware
 4. Set up the Eclipse IDE
 
-## Build Environment Setup
+# Build Environment Setup
 
 Official documentation for this step is at
 [http://ardupilot.org/dev/docs/building-setup-windows-cygwin.html](url)
 
-### Install Cygwin
+## Install Cygwin
 
 Cygwin is an environment to allow programs in Linux or Unix-like systems
 to be compiled and ran natively on Windows. Installation steps are as
@@ -47,9 +45,6 @@ Two final setup steps are done from the **Cygwin Terminal**. This is a terminal 
         pip2 install pymavlink
 
 ## Install the GCC compiler
-
-Installation steps are as follows
-
 1.  Download the GCC Compiler’s installer from
     [firmware.ardupilot.org/Tools/STM32-tools](url) and run the
     installer
