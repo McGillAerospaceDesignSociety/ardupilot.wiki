@@ -7,7 +7,7 @@ Cygwin is an environment to allow programs in Linux or Unix-like systems
 to be compiled and ran natively on Windows. Installation steps are as
 follows.
 
-1.  Go to [www.cygwin.com/install.html](url) and download the installer `setup-x86_64.exe`
+1.  Go to the [Cygwin Install Page](www.cygwin.com/install.html) and download the installer `setup-x86_64.exe`
 
 2.  Open a command prompt and change directory to download location of `setup-x86_64.exe`, then run the following command
     
@@ -34,9 +34,7 @@ Two final setup steps are done from the **Cygwin Terminal**. This is a terminal 
         pip2 install pymavlink
 
 ## Install the GCC compiler
-1.  Download the GCC Compiler’s installer from
-    [firmware.ardupilot.org/Tools/STM32-tools](url) and run the
-    installer
+1.  Download the GCC Compiler’s installer from the [Tools page](firmware.ardupilot.org/Tools/STM32-tools) in Ardupilot firmware and run the installer
 
 2.  Accept the license and default install location
 
